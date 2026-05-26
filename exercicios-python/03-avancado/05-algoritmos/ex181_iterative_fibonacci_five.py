@@ -1,0 +1,15 @@
+def fibonacci(n):
+    a, b = 0, 1
+    for _ in range(n):
+        a, b = b, a + b
+    return a
+
+
+def run():
+    # questao 2
+
+    print (fibonacci(5))
+
+
+if __name__ == "__main__":
+    run()
